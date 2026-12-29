@@ -1,0 +1,20 @@
+- type: entity
+  parent: ClothingBackpackSyndie
+  id: ClothingBackpackSyndieScarHFilled
+  name: SCAR-H kit
+  description: Includes a SCAR-H gun and two cases of ammunition.
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: PouchBackpackPockets
+        - id: FishWeaponRifleDarkScarHBiocode
+        - id: ScarHAmmoKit
+        - id: ScarHAmmoKit
+        - id: FishMagazineLargeScarHSP
+        - id: FishMagazineLargeScarHSP
+        - id: FishMagazineLargeScarHFMJ
+        - id: FishMagazineLargeScarHFMJ
+        - id: ClothingHeadHatSyndie
+        - id: ClothingEyesGlassesSniperThermalSyndie

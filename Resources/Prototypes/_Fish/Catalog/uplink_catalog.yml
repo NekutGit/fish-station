@@ -33,3 +33,25 @@
       - NukeOpsUplink
       - LoneOpsUplink
       - AssaultOpsUplink
+
+- type: listing
+  id: UplinkScarHBundle
+  name: uplink-scar-h-bundle-name
+  description: uplink-scar-h-bundle-desc
+  icon: { sprite: /Textures/_Fish/Objects/Weapons/Guns/Rifles/scarh/Syndicate/big.rsi, state: icon }
+  productEntity: ClothingBackpackSyndieScarHFilled
+  discountCategory: veryRareDiscounts
+  discountDownTo:
+    Telecrystal: 16
+  cost:
+    Telecrystal: 24
+  categories:
+  - UplinkWeaponry
+  restockTime: 1500
+  conditions:
+  - !type:StoreWhitelistCondition
+    whitelist:
+      tags:
+      - NukeOpsUplink
+      - LoneOpsUplink
+      - AssaultOpsUplink
